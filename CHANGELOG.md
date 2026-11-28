@@ -5,6 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [1.0.7] - 2026-11-28
+
+### CI
+
+- stop granting actions: read to the security job (#97)
+- read the automation App secrets from the automation environment (#100)
+
+### Chores
+
+- sync the managed files with the released templates (#99)
+- refresh upstream inputs (#101)
+- refresh upstream inputs (#105)
+- sync the managed files with the released templates (#106)
+- sync the managed files with the released templates (#107)
+- sync the managed files with the released templates (#108)
+
+### Features
+
+- the daily agent audit (#103)
+
 ## [1.0.6] - 2026-11-17
 
 ### Chores
