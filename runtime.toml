@@ -21,18 +21,18 @@
 
 [[series]]
 series = "3.14"
-cpython = "3.14.10"
-pbs_tag = "20261201"
+cpython = "3.14.11"
+pbs_tag = "20261208"
 
 [series.sha256]
-x86_64 = "5fb0ad8fb10728de5e0edc7d70b816263cbeed6760cea9d0bcd9846fd2039589"
-aarch64 = "c621a9b25eeca6cd6f5d0d7c5b555c3a5d6035703986b0e14625cc181e83a34c"
+x86_64 = "93d340a59969c47302e6f8e2a4fd8014d01f83996062dc3c3881a6f57ed86d3e"
+aarch64 = "21f1164afe6e7c5908b46d4b0759bb6dc7d7bb89fb8f1e5bbcdddfd9cd3adb35"
 
 [[series]]
 series = "3.15"
-cpython = "3.15.2"
-pbs_tag = "20261201"
+cpython = "3.15.3"
+pbs_tag = "20261208"
 
 [series.sha256]
-x86_64 = "45b4e4173efa8ffffa57af181517e4d62fed031c26e6dcff7962b356a0e34e21"
-aarch64 = "ed8f7de4fd83959d83d58b520ef1eba66362215f391b57dc0f06e531053af66d"
+x86_64 = "c2c2993b2596ecab4aeee241a61d3aa52b0420782604b3dfac499c0aa8942323"
+aarch64 = "55653115ec673794ad91536ff7f2b1dbf12dc9094fb9fe980b9528b8d434a96c"
