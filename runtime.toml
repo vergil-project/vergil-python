@@ -22,17 +22,17 @@
 [[series]]
 series = "3.14"
 cpython = "3.14.11"
-pbs_tag = "20261211"
+pbs_tag = "20261215"
 
 [series.sha256]
-x86_64 = "aaa35bdf0d0e1319bebdeb87b480c990ad47aecf3d76ac20bcfcb4f482907aaa"
-aarch64 = "e3f52f9be7062b915c5c45d3d7f91dd757f3e28c9ad4e76d19f8fc75b0c8797e"
+x86_64 = "af8720bd1e0d71d84f3da6cbf0d8ac93fc1bc381e868f173c880a3f134bd0b19"
+aarch64 = "0d5e1d3b73331d78d11d2d8653f20fb6efb1ac2fac62845cd7fdd87dc2da2758"
 
 [[series]]
 series = "3.15"
 cpython = "3.15.3"
-pbs_tag = "20261211"
+pbs_tag = "20261215"
 
 [series.sha256]
-x86_64 = "9df18f1211e53504f276e17c4f5a4d833ab1a7d18dc33ca61d26cdfeb8d1ded1"
-aarch64 = "a2d8699488b6f03face872573a678039f2cf71c87261fe22cbeba82fecf72f27"
+x86_64 = "8b24d2ebd7326059c68fabc9101526523421fc54b3a56e89e77b113111677da5"
+aarch64 = "f3cc37a6c2bc9e6e7b1dbae6c4b831a9c40721e06030b8421d0dc1669057e46d"
